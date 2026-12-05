@@ -1,0 +1,7 @@
+scope,pairs,both_correct,both_unsupported,both_supported,both_wrong,both_correct_rate,correct_score_order,score_order_rate,score_ties,mean_score_gap,ordered_but_same_decision
+ALL,150,70,68,10,2,0.4666666666666667,133,0.8866666666666667,0,0.4206122709717601,63
+real,100,39,54,6,1,0.39,88,0.88,0,0.35002146129030737,49
+synthetic,50,31,14,4,1,0.62,45,0.9,0,0.5617938903346658,14
+real|NOT ENOUGH INFO,50,28,17,4,1,0.56,43,0.86,0,0.47653634096495806,15
+real|REFUTES,50,11,37,2,0,0.22,45,0.9,0,0.22350658161565662,34
+synthetic|REFUTES,50,31,14,4,1,0.62,45,0.9,0,0.5617938903346658,14

@@ -1,0 +1,2 @@
+# Necessario solo per rigenerare le figure. verify.py usa la libreria standard.
+matplotlib==3.10.8

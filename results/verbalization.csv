@@ -1,0 +1,5 @@
+context,verbalization,expected_positive,recognized_positive,expected_negative,accepted_negative,verification
+full,concatenation,35,27,8,3,CP04_TABLE_TRANSCRIPTION
+full,reformulation,35,33,8,3,CP04_TABLE_TRANSCRIPTION
+passage,concatenation,35,25,8,1,CP04_TABLE_TRANSCRIPTION
+passage,reformulation,35,32,8,1,CP04_TABLE_TRANSCRIPTION

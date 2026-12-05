@@ -1,0 +1,26 @@
+file,source_artifact,source_sha256,transformation
+results/policies.csv,dub_e6_policies_cp04.csv,9d503091af9be64eeb6ece072dbe44112e47d4a88c780c941808d8f787b14694,"byte-identical copy, rename"
+results/graph_metrics.csv,dub_e6_aggregates.csv,d3fa37012820563bd82e843cd2f4b1c6cd438d4dfbf7a5baaee20dda13c82115,"byte-identical copy, rename"
+results/joint_ablation.csv,dub_e6_joint_ablation_I.csv,61d80fa15e85c19e4f7a0b2b76251cac74ea52b50c520ad949336a0ce8b8690d,"byte-identical copy, rename"
+results/positive_filter.csv,dub_e6_positive_filter.csv,689557cdb170d815fc305c489afea06fc9b756ad59d54d133e576b7352280455,"byte-identical copy, rename"
+results/component_fates.csv,s01_component_fates_aggregates.csv,ba55fd56c92c063b11403ab3ed5eb6b0e68e44bdf979dcac3b821ba042bf8d9c,"byte-identical copy, rename"
+results/identity_repairs.csv,dub_identity_repairs_cp04.csv,0ddfb9e0a7227907bca50294c7f044da89370043f9913eb27e7540495f2e3f23,"byte-identical copy, rename"
+results/combo.csv,combo_cp04_pairwise.csv,30cf511f3c1243c531373357819aaf33a7dacf171450f4a8438ef8325ce0f2ba,"byte-identical copy, rename"
+results/minicheck_external.csv,minicheck_external_aggregates.csv,5cbf3969a61e9448fe3dba3b8eef6201ab350fa0f02f3ccee8c537368e11aeeb,"byte-identical copy, rename"
+results/vitaminc_pairs.csv,vitaminc_pairs_aggregates.csv,1d4ebeca143c9250b07629b8daf7aa5902a5fa83c1015fbe2e73b2e2f4d2b99c,"byte-identical copy, rename"
+data/corpus_scopes.csv,dub_corpus_scopes.csv,a604f8bbd1715307ceb57e42a21e1aea7d9d0d3b7df9cd23a777490005e7ab54,"byte-identical copy, rename"
+data/corpus_areas.csv,dub_corpus_areas.csv,70a17b7c64e757264d49b5b84d3713a623e7c6ca70ea4b2cbfc7f41e5e5dca2c,"byte-identical copy, rename"
+results/degree_distribution.csv,dub_degree_distribution_I3.csv,69cfdfc0cd5246d653af1b546d0b38e51f688a94533368456a9edf80d936c862,"byte-identical copy, rename"
+results/repeatability.csv,comparison_pairs.csv,0281230fef5f076b59fb1ec5e5c64cb85c4849bcd0d3bfd2a2e74b35bed740bd,"group by document, chunk, stage; count comparisons and mean Jaccard; omit individual pairs"
+results/paraphrase_matching.csv,E2_matching_B3a.csv,eaac8d191da79e73c5cbd4e03047353f78d3e613733c09d2ba367bcfcf8bc63a,drop internal archive member path only
+results/paraphrase_coverage.csv,E2_transizioni_B3a.csv,58d4a9f5bcf20a503d8e14d4485481d1d49b52e299a8cc8991d3d23ef8831cde,"sum flags per condition and stage; exclude claim, individual scores and IDs"
+results/qa_vs_direct.csv,QA_DIRECT_COSTI_C.csv,d486f55deda970df47e93bad4279ed76911f21ffadd0a16a23522b8ed24e1b3d,copy strict paired cost table and add raw distinct triples from concordant CP04 and E4 report
+results/qa_vs_direct.csv,mediazione.tex,7907bf624bda05067543dc2be512dad7ae90472bbf7c2ad1cef2a4fb0f6ac4b6,copy strict paired cost table and add raw distinct triples from concordant CP04 and E4 report
+results/qa_vs_direct.csv,E4_report_consolidato.md,16a257e0f2ad2201cf36471db7aaa9d62e7afeabb669a4ac07eaf8fd0c4a4db1,copy strict paired cost table and add raw distinct triples from concordant CP04 and E4 report
+results/controls.csv,v1_controls.csv,78baf7bd55c4725229af69962dc04576411594493f469dd49ae1ff414dc760a8,count gold and stored predictions by version/class
+results/controls.csv,v2_controls.csv,079de99371c80a4b5ba4c1a061500cc13f1664c13626471bb05d8a6bab334d61,count gold and stored predictions by version/class
+results/support_transitions.csv,policy_ledger.jsonl,2b0f41754877ccc41501562c084da0435507acfe5e83979df942aa5202ab6c69,common20 IDs; count paired archived binary predictions
+results/support_transitions.csv,occorrenze_tre_viste.csv,9048cb02463bca741af2afa4f6e80452867298a4eb92beb38b20ee9ee815ca22,common20 IDs; count paired archived binary predictions
+data/corpus_documents.csv,CORPUS_FULL_COPERTURA_CP008.csv,398abed846cf61e70bc4c035fddaec682e7008326e67a1a773db9e723b58d049,select bibliographic labels and counts; exclude hashes
+results/human_review.csv,valutazione.tex,e833635a08a0702125d19565ccd9e5f62a2b46d547d0c967f57d66ac8a2b77f2,transcribe frozen table; no claim-level verification
+results/verbalization.csv,valutazione.tex,e833635a08a0702125d19565ccd9e5f62a2b46d547d0c967f57d66ac8a2b77f2,transcribe frozen table; no claim-level verification

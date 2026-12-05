@@ -1,0 +1,17 @@
+vista,universo,N,mantenute,P,nodi,triple_distinte,WCC,LCC
+raw,full,4126,4126,4003,3988,4060,491,2630
+raw,common20,4053,4053,3932,3925,3988,478,2599
+matched_local,full,4126,4055,3134,3324,3897,199,2753
+matched_local,common20,4053,4053,3132,3323,3895,199,2752
+global,full,4126,4109,2322,2887,4006,132,2577
+global,common20,4053,4053,2296,2866,3952,131,2557
+freq_all,full,4126,4109,3316,2887,4006,132,2577
+freq_all,common20,4053,4053,3271,2866,3952,131,2557
+cluster_hub10_frequency,full,4126,4115,3436,3136,4018,179,2693
+cluster_hub10_frequency,common20,4053,4053,3385,3110,3958,177,2674
+cluster_combined_frequency,full,4126,4116,3569,3354,4024,250,2724
+cluster_combined_frequency,common20,4053,4053,3514,3321,3963,248,2698
+freq_entities_raw_predicates,full,4126,4109,3408,2887,4014,132,2577
+freq_entities_raw_predicates,common20,4053,4053,3363,2866,3960,131,2557
+combined_freq_raw_pred,full,4126,4116,3659,3354,4032,250,2724
+combined_freq_raw_pred,common20,4053,4053,3604,3321,3971,248,2698

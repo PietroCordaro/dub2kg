@@ -1,0 +1,5 @@
+human_label,automatic_positive,automatic_negative,total,verification
+full_support,38,11,49,CP04_TABLE_TRANSCRIPTION
+not_full_support,2,3,5,CP04_TABLE_TRANSCRIPTION
+contradiction,0,3,3,CP04_TABLE_TRANSCRIPTION
+indeterminate,0,3,3,CP04_TABLE_TRANSCRIPTION

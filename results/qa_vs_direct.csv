@@ -1,0 +1,3 @@
+method,chunks,documents,reference_facts,raw_tokens,resolution_tokens,total_tokens,raw_calls,resolution_calls,raw_positive,final_positive,raw_distinct_triples
+original,11,10,148,102687,108415,211102,155,454,67,57,338
+direct,11,10,148,16643,95630,112273,11,387,94,66,267

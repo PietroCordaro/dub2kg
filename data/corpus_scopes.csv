@@ -1,0 +1,3 @@
+scope,documents,chunks,characters,words,word_count_rule,verification
+E1_historical,12,39,73951,12098,python str.split on reconstructed documents,DOCUMENT_AND_CHUNK_SHA256_VERIFIED
+DUB_full,54,135,249815,40824,historical inventory reported; not recomputed from full text,HISTORICAL_METADATA_SUMS
