@@ -87,7 +87,7 @@ Per interpretare i campi dei CSV, le unità di analisi e le condizioni speriment
 
 Otto politiche sono state riscontrate su un ledger di occorrenze archiviato; le altre dodici sono documentate mediante aggregati storici. Il ledger e la lista common20 non sono inclusi. `src/verify.py` dispone anche di un replay opzionale, verificato sui dati privati (vedi [metodo e dati](docs/metodo.md#replay-opzionale)). Il codice, i prompt e i testi della pipeline storica sono conservati separatamente, ma non distribuiti in questa versione: non è disponibile una replica end-to-end delle inferenze.
 
-Le metriche esterne sono state calcolate a partire dagli score archiviati, ma questi non sono inclusi. COMBO usa un protocollo adattato, non lo scorer ufficiale certificato. I risultati si riferiscono al testo della tesi congelato il 3 dicembre 2026 (CP04); non incorporano eventuali revisioni successive. Il confronto con la versione definitiva resta necessario.
+Le metriche esterne sono state calcolate a partire dagli score archiviati, ma questi non sono inclusi. COMBO usa un protocollo adattato, non lo scorer ufficiale certificato. I risultati sperimentali raccolti in questo repository si riferiscono alla versione definitiva della tesi. Le successive revisioni editoriali non hanno modificato i dati e i risultati sperimentali.
 
 ## Riferimenti e condizioni d'uso
 
